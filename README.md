@@ -181,6 +181,27 @@ Sidebar, Header, DataTable, FormContainer
 
 ---
 
+## 🌐 **Sitio Web Desplegado**
+
+**🚀 URL de Producción**: [http://hogar360-amazonq.s3-website-us-east-1.amazonaws.com](http://hogar360-amazonq.s3-website-us-east-1.amazonaws.com)
+
+**Credenciales de prueba:**
+```
+👤 Admin:
+email: admin@hogar360.com
+password: admin123
+
+🏪 Vendedor:
+email: vendedor@hogar360.com
+password: vendedor123
+
+🛒 Comprador:
+email: comprador@hogar360.com
+password: comprador123
+```
+
+---
+
 ## 🔧 **Configuración del Entorno**
 
 ### **Requisitos**

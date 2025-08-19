@@ -9,6 +9,19 @@
 
 ---
 
+## 🌐 **Sitio Web en Vivo**
+
+**🚀 URL de Producción**: [http://hogar360-amazonq.s3-website-us-east-1.amazonaws.com](http://hogar360-amazonq.s3-website-us-east-1.amazonaws.com)
+
+**🔑 Credenciales de Prueba:**
+| Rol | Email | Password |
+|-----|-------|----------|
+| **Admin** | admin@hogar360.com | admin123 |
+| **Vendedor** | vendedor@hogar360.com | vendedor123 |
+| **Comprador** | comprador@hogar360.com | comprador123 |
+
+---
+
 ## 🚀 **Inicio Rápido**
 
 ```bash
@@ -25,7 +38,7 @@ npm run build
 npm run preview
 ```
 
-**🌐 Aplicación disponible en:** `http://localhost:5173`
+**🌐 Desarrollo disponible en:** `http://localhost:5173`
 
 ---
 

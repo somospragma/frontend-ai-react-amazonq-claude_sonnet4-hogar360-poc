@@ -49,7 +49,6 @@ export const CasaForm = ({ onSubmit, loading = false }: CasaFormProps) => {
   };
 
   const getMaxDate = () => {
-    const today = new Date();
     const maxDate = new Date();
     maxDate.setMonth(maxDate.getMonth() + 1);
     return maxDate.toISOString().split('T')[0];

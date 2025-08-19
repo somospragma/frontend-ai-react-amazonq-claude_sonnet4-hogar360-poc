@@ -1,3 +1,4 @@
+import userAvatarSvg from '../assets/images/user-avatar.svg';
 import { useState, useEffect } from 'react';
 import { useAuthStore } from '../shared/store/authStore';
 import { Sidebar } from '../components/organisms/Sidebar';
@@ -246,7 +247,7 @@ export const Locations = () => {
                 className="w-8 h-8 rounded-full focus:outline-none focus:ring-2 focus:ring-primary-500"
               >
                 <img
-                  src="/src/assets/images/user-avatar.png"
+                  src={userAvatarSvg}
                   alt="Avatar"
                   className="w-8 h-8 rounded-full"
                 />

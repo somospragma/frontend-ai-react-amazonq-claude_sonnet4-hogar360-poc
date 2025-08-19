@@ -1,5 +1,6 @@
 import { useAuthStore } from '../../../shared/store/authStore';
 import { Icon } from '../../atoms/Icon';
+import userAvatarSvg from '../../../assets/images/user-avatar.svg';
 
 interface LayoutProps {
   children: React.ReactNode;
@@ -25,7 +26,7 @@ export const Layout = ({ children }: LayoutProps) => {
             <div className="flex items-center space-x-4">
               <div className="flex items-center space-x-2">
                 <img
-                  src="/src/assets/images/user-avatar.png"
+                  src={userAvatarSvg}
                   alt="Avatar"
                   className="w-8 h-8 rounded-full"
                 />

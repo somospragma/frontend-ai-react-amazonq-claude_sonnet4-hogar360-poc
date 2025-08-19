@@ -1,4 +1,4 @@
-import { useState } from 'react';
+
 import type { User } from '../../../shared/interfaces/types';
 import { Icon } from '../../atoms/Icon';
 import { Pagination } from '../Pagination';

@@ -1,3 +1,4 @@
+import userAvatarSvg from '../assets/images/user-avatar.svg';
 import { useState, useEffect } from 'react';
 import { useAuthStore } from '../shared/store/authStore';
 import { Sidebar } from '../components/organisms/Sidebar';
@@ -6,7 +7,7 @@ import { HorarioList } from '../components/molecules/HorarioList';
 import { HorariosDisponibles } from '../components/molecules/HorariosDisponibles';
 import { createHorarioVisita, getHorariosByVendedor, deleteHorarioVisita } from '../shared/mocks/horarios';
 import { Navigate } from 'react-router-dom';
-import type { CreateHorarioVisitaRequest, HorarioVisita } from '../shared/interfaces/types';
+import type { CreateHorarioVisitaRequest } from '../shared/interfaces/types';
 
 export const Horarios = () => {
   const { user, isAuthenticated, logout } = useAuthStore();
@@ -130,7 +131,7 @@ export const Horarios = () => {
                 className="w-8 h-8 rounded-full focus:outline-none focus:ring-2 focus:ring-primary-500"
               >
                 <img
-                  src="/src/assets/images/user-avatar.png"
+                  src={userAvatarSvg}
                   alt="Avatar"
                   className="w-8 h-8 rounded-full"
                 />
@@ -215,7 +216,7 @@ export const Horarios = () => {
                     {message.text}
                   </div>
                 )}
-                <HorarioForm onSubmit={handleCreateHorario} loading={loading} vendedorId={user.id} />
+                <HorarioForm onSubmit={handleCreateHorario} loading={loading} vendedorId={user?.id || ''} />
               </div>
             </div>
           )}

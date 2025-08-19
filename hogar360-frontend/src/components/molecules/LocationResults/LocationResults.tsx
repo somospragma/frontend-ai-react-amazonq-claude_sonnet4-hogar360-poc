@@ -1,4 +1,4 @@
-import { useState } from 'react';
+
 import type { City } from '../../../shared/interfaces/types';
 import { Pagination } from '../Pagination';
 

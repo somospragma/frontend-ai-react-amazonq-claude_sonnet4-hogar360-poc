@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { useLocation, Link } from 'react-router-dom';
 import { Icon } from '../../atoms/Icon';
-import { useAuthStore } from '../../../shared/store/authStore';
 
 interface MenuItem {
   id: string;
@@ -23,7 +22,6 @@ const menuItems: MenuItem[] = [
 export const Sidebar = () => {
   const [isCollapsed, setIsCollapsed] = useState(true);
   const location = useLocation();
-  const { user } = useAuthStore();
 
   const toggleSidebar = () => {
     setIsCollapsed(!isCollapsed);
