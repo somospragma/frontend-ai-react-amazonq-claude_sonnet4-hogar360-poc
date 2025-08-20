@@ -23,6 +23,7 @@ jobs:
           node-version: '18'
 
       - name: Install dependencies
+        working-directory: hogar360-frontend
         run: npm ci
 
       - name: SonarCloud Scan
@@ -33,7 +34,7 @@ jobs:
             -Dsonar.organization=${{ vars.SONAR_ORGANIZATION }}
             -Dsonar.projectName=${{ vars.SONAR_PROJECT_NAME }}
             -Dsonar.projectVersion=1.0
-            -Dsonar.sources=src
+            -Dsonar.sources=hogar360-frontend/src
             -Dsonar.sourceEncoding=UTF-8
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
